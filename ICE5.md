@@ -1,5 +1,6 @@
 **ICE5**
-1.Linear Regression:**
+
+**1.Linear Regression:**
 
 
 ![](https://github.com/sindhumudireddy16/Python/blob/master/ICE5/Documents/task%201.PNG)
